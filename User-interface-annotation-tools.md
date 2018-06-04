@@ -1,21 +1,21 @@
-## [hypothes.is](https://web.hypothes.is/)
+### [hypothes.is](https://web.hypothes.is/)
 
-(+) free and open source
-(+) web annotation standard
-(-) only highlight text (see [issue](https://github.com/hypothesis/product-backlog/issues/669))
+**+** free and open source, web annotation standard
 
-## [zipboard](https://zipboard.co/)
+**-** only highlight text (see [issue](https://github.com/hypothesis/product-backlog/issues/669))
 
-(+) functionality
-(+) free for one project
-(-) requires browser plugin to create annotations
-(-) not web annotations standard
+### [zipboard](https://zipboard.co/)
 
-## Diigo
+**+** functionality, free for one project
+
+**-** requires browser plugin to create annotations, not web annotations standard
+
+### Diigo
 
 ...
 
 ### [Juunto](https://juntoo.co/)
 
-* + functionality
-* - discontinued
+**+** functionality
+
+**-** discontinued
