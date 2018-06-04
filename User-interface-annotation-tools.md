@@ -1,4 +1,4 @@
-### [https://zipboard.co/ zipboard]
+### [zipboard](https://zipboard.co/)
 
 * + functionality
 * + free for one project
