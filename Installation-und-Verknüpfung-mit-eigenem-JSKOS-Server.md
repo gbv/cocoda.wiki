@@ -18,6 +18,7 @@ Unter localhost:3000/voc ist das heruntergeladene Schema.
 
 Im Ordner config/cocoda.default.json:
 
+### cocoda.default.json editieren
 Bei der [RVK] "baseUrl": "//coli-conc.gbv.de/rvk/api/",
 den Inhalt löschen und durch "http://localhost:3000/", ersetzen.
 
