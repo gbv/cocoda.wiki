@@ -13,7 +13,6 @@
     npm run start
 
 Läuft nun unter localhost:3000.
-Unter localhost:3000/voc ist das heruntergeladene Schema.
 
 ### Cocoda-Server Installation, lokale config-file
 	git clone git@github.com:gbv/cocoda.git
