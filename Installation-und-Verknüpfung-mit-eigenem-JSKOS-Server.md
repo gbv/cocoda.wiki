@@ -11,16 +11,18 @@
 Läuft nun unter localhost:3000.
 Unter localhost:3000/voc ist das heruntergeladene Schema.
 
-### Cocoda-Server Installation
+### Cocoda-Server Installation, lokale config-file
 	git clone git@github.com:gbv/cocoda.git
 	cd cocoda
 	npm install
+        echo '{}' > config/cocoda.json
 
-Im Ordner config/cocoda.default.json:
+### cocoda.json editieren
+Im Ordner config/cocoda.json:
+Alles aus config/cocoda.default.json kopieren und folgende Änderungen durchführen:
 
-### cocoda.default.json editieren
-Bei der [RVK] "baseUrl": "//coli-conc.gbv.de/rvk/api/",
-den Inhalt löschen und durch "http://localhost:3000/", ersetzen.
+Bei der [RVK] "baseUrl": `"//coli-conc.gbv.de/rvk/api/",`
+den Inhalt löschen und durch `"http://localhost:3000/",` ersetzen.
 
     {
       "notation": ["RVK"],
@@ -31,8 +33,9 @@ den Inhalt löschen und durch "http://localhost:3000/", ersetzen.
       "provider": "ConceptApi",
       "priority": 2
     },
+Außerdem `"overrideRegistries": true,` setzen (normal 'false')
 
-Dann:
+### Start Cocoda
 	
 	npm run dev
 
