@@ -14,10 +14,10 @@
 
 Läuft nun unter localhost:3000.
 
-### Cocoda-Server Installation, lokale config-file
-	git clone git@github.com:gbv/cocoda.git
-	cd cocoda
-	npm install
+### Cocoda Installation, lokale config-file
+    git clone git@github.com:gbv/cocoda.git
+    cd cocoda
+    npm install
     echo '{}' > config/cocoda.json
 
 ### cocoda.json editieren
