@@ -6,8 +6,12 @@
 ### Datenimport des RVK-Schemas
 	jskos-import schemes https://coli-conc.gbv.de/rvk/api/voc
 
+### Datenimport des RVK-Vokabulars
+    jskos-import concepts https://coli-conc.gbv.de/rvk/data/2019_1/rvko_2019_1.ndjson
+
 ### Server starten
     npm run start
+
 Läuft nun unter localhost:3000.
 Unter localhost:3000/voc ist das heruntergeladene Schema.
 
