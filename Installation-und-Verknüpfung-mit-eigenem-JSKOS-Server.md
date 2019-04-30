@@ -18,7 +18,7 @@ Läuft nun unter localhost:3000.
 	git clone git@github.com:gbv/cocoda.git
 	cd cocoda
 	npm install
-        echo '{}' > config/cocoda.json
+    echo '{}' > config/cocoda.json
 
 ### cocoda.json editieren
 Im Ordner config/cocoda.json:
