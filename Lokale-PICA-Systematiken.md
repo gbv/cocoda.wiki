@@ -6,7 +6,7 @@ Beispiel: Systamtik der Hamburg-Bibliographie:
 
 Die lokale Systematik könnte von PICA nach JSKOS konvertiert und in Cocoda eingebunden werden.
 
-Interessant wäre z.B. ein Mapping der Zeitschlagwörter. Diese sind bisher nicht in Beluga übernommen:
+Interessant wäre z.B. ein Mapping der Zeitschlagwörter (bspw. auf [PeriodO](https://perio.do/en/)). Diese sind bisher nicht in Beluga übernommen:
 
 * https://beluga.sub.uni-hamburg.de/vufind/Record/894961926?rank=1
 * http://vhlbs.rrz.uni-hamburg.de:8080/DB=10/XMLPRS=N/PPN?PPN=894961926
