@@ -1,17 +1,27 @@
-### Vorraussetzungen
+Die direkte Bearbeitung von Mappings in Wikidata ist bislang noch nicht mit Cocoda möglich. Als Workaround funktioniert folgendes Vorgehen, das in Zukunft vereinfacht werden soll:
 
-- Installation von [Wikidata-JSKOS](https://github.com/gbv/wikidata-jskos)
-- Ein Account bei WikiMedia(Wikidata, Wikipedia etc.)
+### Voraussetzungen
 
-## JSKOS-Mappings in Wikidata aktualiseren.
+- Installation des Kommandozeilenprogramms `wdjskos` (siehe [wikidata-jskos](https://www.npmjs.com/package/wikidata-jskos)):
 
-1. Als erstes benötigt man ein JSKOS-Mapping, dies kriegt man von Cocoda, indem man im Mapping-Browser rechts auf das `i`(sow mapping details) klickt. Nun unten rechts auf das </>-Zeichen und von dort aus downloaden.
+      npm install -g wikidata-jskos
 
-2. Nun muss man mit dem Befehl `wdjskos i mapping.json > wikidata.json` ein Wikidata-JSON-Item erstellen.
+- Installation des Kommandozeilenprogramms `wd` (siehe [wikidata-cli](https://www.npmjs.com/package/wikidata-cli)):
 
-3. Dieses Item hat aber unnötige Felder, also vereinfachen wir es.
+      npm install -g wikidata-cli
+
+- Ein Wikimedia-Account (Wikidata, Wikipedia etc.)
+
+## JSKOS-Mappings in Wikidata aktualieren oder neu eintragen
+
+1. Als erstes wird ein Mapping im JSKOS-Format benötigt. Dies kann in Cocoda angelegt und heruntergeladen werden, indem im Mapping-Browser rechts auf das `i` ("show mapping details") geklickt wird. Nun unten rechts auf das `</>`-Zeichen klicken und von dort aus den JSKOS-Datensatz downloaden, beispielsweise in eine Datei mit dem Namen `mapping.json`.
+
+2. Nun mit dem Befehl `wdjskos i mapping.json > wikidata.json` das JSKOS-Format in Wikidata-JSON umwandeln.
+
+3. Der Wikidata-JSON-Datensatz hat aber noch Felder die vereinfacht werden müssen:
 
 **Normal:**
+
 ~~~json
 {
   "id": "Q2329",
@@ -33,6 +43,7 @@
 ~~~
 
 **Vereinfachung:**
+
 ~~~json
 {
   "id": "Q2329",
@@ -45,4 +56,4 @@
 }
 ~~~
 
-4. Mit dem Befehl `wd edit-item ./wikidata.json` wird der Inhalt der JSKOS-Datei nach Wikidata übertragen.
+4. Mit dem Befehl `wd edit-item wikidata.json` wird das Mapping in `wikidata.json` in Wikidata eingetragen. Sofern das Mapping keine vorhandene `id` hat, wird ein neues Wikidata-Statement angelegt (**Vorsicht Duplikate!**), ansonsten wird ein vorhandenes Statement geändert.
