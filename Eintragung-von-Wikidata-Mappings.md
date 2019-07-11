@@ -16,10 +16,8 @@ Die direkte Bearbeitung von Mappings in Wikidata ist bislang noch nicht mit Coco
 
 1. Als erstes wird ein Mapping im JSKOS-Format benötigt. Dies kann in Cocoda angelegt und heruntergeladen werden, indem im Mapping-Browser rechts auf das `i` ("show mapping details") geklickt wird. Nun unten rechts auf das `</>`-Zeichen klicken und von dort aus den JSKOS-Datensatz downloaden, beispielsweise in eine Datei mit dem Namen `mapping.json`.
 
-2. Nun mit dem Befehl `wdjskos i mapping.json > wikidata.json` das JSKOS-Format in Wikidata-JSON umwandeln.
-
-3. Der Wikidata-JSON-Datensatz hat aber noch Felder die vereinfacht werden müssen:
-
+2. Nun mit dem Befehl `wdjskos mapping-item mapping.json > wikidata.json` das JSKOS-Format in Wikidata-JSON umwandeln.
+ 
 **Normal:**
 
 ~~~json
@@ -56,4 +54,6 @@ Die direkte Bearbeitung von Mappings in Wikidata ist bislang noch nicht mit Coco
 }
 ~~~
 
-4. Mit dem Befehl `wd edit-item wikidata.json` wird das Mapping in `wikidata.json` in Wikidata eingetragen. Sofern das Mapping keine vorhandene `id` hat, wird ein neues Wikidata-Statement angelegt (**Vorsicht Duplikate!**), ansonsten wird ein vorhandenes Statement geändert.
+**Mit dem Befehl `wdjskos mapping-item mapping.json -i > wikidata.json` kann es sofort als vereinfachte Form dargestellt werden.**
+
+3. Mit dem Befehl `wd edit-item wikidata.json` wird das Mapping in `wikidata.json` in Wikidata eingetragen. Sofern das Mapping keine vorhandene `id` hat, wird ein neues Wikidata-Statement angelegt (**Vorsicht Duplikate!**), ansonsten wird ein vorhandenes Statement geändert.
