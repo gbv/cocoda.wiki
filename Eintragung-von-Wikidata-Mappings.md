@@ -2,7 +2,7 @@ Die direkte Bearbeitung von Mappings in Wikidata ist bislang noch nicht mit Coco
 
 ### Voraussetzungen
 
-- Installation des Kommandozeilenprogramms `wdjskos` (siehe [wikidata-jskos](https://www.npmjs.com/package/wikidata-jskos)):
+- Installation des Kommandozeilenprogramms `wdjskos` (siehe [wikidata-jskos](https://www.npmjs.com/package/wikidata-jskos)) in Version 0.2.3 oder höher:
 
       npm install -g wikidata-jskos
 
@@ -37,8 +37,6 @@ Die direkte Bearbeitung von Mappings in Wikidata ist bislang noch nicht mit Coco
   }
 }
 ~~~
-
-*Bislang ist die Konvertierung nur mit BK und GND getestet, bei RVK gibt es noch einen Bug aufgrund der Kodierung von Leerzeichen in URIs*
 
 **Mit dem Befehl `wdjskos mapping-item mapping.json -i > wikidata.json` kann es als vereinfachte Form dargestellt werden. Dies ist auch nötig, der dritte Schritt wird somit ermöglicht.**
 
