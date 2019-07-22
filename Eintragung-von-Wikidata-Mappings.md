@@ -55,3 +55,8 @@ Die direkte Bearbeitung von Mappings in Wikidata ist bislang noch nicht mit Coco
 
 
 3. Mit dem Befehl `wd edit-item wikidata.json` wird das Mapping in `wikidata.json` in Wikidata eingetragen. Sofern das Mapping keine vorhandene `id` hat, wird ein neues Wikidata-Statement angelegt (**Vorsicht Duplikate!**), ansonsten wird ein vorhandenes Statement geändert.
+
+## Notizen
+
+- Wir könnten [wikidata-edit](https://github.com/maxlath/wikibase-edit) nutzen, um ein Claim zu speichern. Dies wird auch von wikidata-cli genutzt (siehe [hier](https://github.com/maxlath/wikibase-cli/blob/master/lib/edit/edit_command.js)).
+- Die Implementierung mit wikidata-edit sieht auf den ersten Blick sehr einfach aus. Die Frage ist noch, wie genau wir die Tokens der User speichern. Wenn sie im JWT gespeichert sind, dann hätten auch Cocoda sowie jeder Dienst, der Authentifizierung nutzt, Zugriff auf die Tokens des Users. Darüber hinaus braucht man für eine Authentifizierung bei wikidata-edit via OAuth auch noch Consumer Token/Secret, d.h. die müssten dann denke ich bei wikidata-jskos hinterlegt werden.
