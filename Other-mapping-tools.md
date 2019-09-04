@@ -27,8 +27,10 @@ AMsterdam ALignment GenerAtion MEtatool) is an Open Source web-application for c
 ## [Ariadne](http://heritagedata.org/vocabularyMatchingTool)
 
 ![](http://ariadne-portal.dcu.gr/img/services/vocabulary_matching_tool_service.png)
+![](https://vmt.ariadne.d4science.org/vmt/img/vmt-app.png)
 
 https://github.com/cbinding/VocabularyMatchingTool
+https://vmt.ariadne.d4science.org/vmt/vmt-app.html
 
 ## ccmapper
 
