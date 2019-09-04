@@ -1,0 +1,39 @@
+## [mix'n'match](https://tools.wmflabs.org/mix-n-match/)
+
+Web application to match Wikidata items against individual concepts from authority files (Open Source but only one instance in use).
+
+## [soweego](https://meta.wikimedia.org/wiki/Grants:Project/Hjfocs/soweego)
+
+Another application to match Wikidata items against individual concepts from authority files
+
+## [OpenRefine](http://openrefine.org/)
+
+Java application for data cleaning with strong support of mapping based on labels and optional properties ([Reconciliation API](https://github.com/OpenRefine/OpenRefine/wiki/Reconciliation-Service-API)).
+
+##  [YAM++](http://yamplusplus.lirmm.fr/)
+
+Bellahsene, Z., Emonet, V., Ngo, D., Todorov, K.: YAM++ Online: a web platform for ontology and thesaurus matching and mapping validation. In: Blomqvist, E., et al. (eds.) ESWC 2017. LNCS, vol. 10577, pp. 137–142. Springer, Cham (2017). <https://doi.org/10.1007/978-3-319-70407-4_26>
+
+![yamplusplus-screenshot](https://user-images.githubusercontent.com/299856/47015612-be49e180-d14d-11e8-8253-fa0c9a2177a3.png)
+
+## [cultuurLink](http://cultuurlink.beeldengeluid.nl/app/)
+
+Web application to map custom SKOS vocabularies against vocabularies in the Dutch cultural heritage hub (including AAT).
+
+## [Amalgame](http://semanticweb.cs.vu.nl/amalgame/)
+
+AMsterdam ALignment GenerAtion MEtatool) is an Open Source web-application for creating, analyzing and evaluating vocabulary alignments.
+
+## [Ariadne](http://heritagedata.org/vocabularyMatchingTool)
+
+![](http://ariadne-portal.dcu.gr/img/services/vocabulary_matching_tool_service.png)
+
+https://github.com/cbinding/VocabularyMatchingTool
+
+## ccmapper
+
+Closed source web application by [Pansoft](http://www.pansoft.de/) to map thesauri and classification systems against DDC.
+
+## xTree connect
+
+Closed source web application, part of [xTree vocabulary management tool](https://www.digicult-verbund.de/de/digicultxtree) by digiCult.
