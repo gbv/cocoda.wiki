@@ -1,8 +1,10 @@
-Diese Anleitung soll eine kurze, allgemeine Übersicht darüber geben wie neue Vokabulare in [das Mapping-Tool Cocoda](https://coli-conc.gbv.de/cocoda/) integriert werden können. Die Details der Umsetzung hängen vom jeweiligen Vokabular ab und davon ob das Vokabular in der zentralen Cocoda-Instanz der VZG oder nur in einer eigenen Cocoda-Instanz verfügbar sein soll.
+Diese Anleitung soll eine kurze, allgemeine Übersicht darüber geben wie neue Vokabulare in [das Mapping-Tool Cocoda](https://coli-conc.gbv.de/cocoda/) integriert werden können. Die Details der Umsetzung hängen vom jeweiligen Vokabular ab und davon ob das Vokabular in der [zentralen Cocoda-Instanz der VZG](https://coli-conc.gbv.de/cocoda/app/) oder nur in einer eigenen Cocoda-Instanz verfügbar sein soll.
 
-## Schritt 1: Vokabular identifizieren und beschreiben
+# Übersicht
 
-Zuerst sollte überprüft werden, ob das neue Vokabular bereits in [BARTOC](https://bartoc.org/) und in der [kos-registry] (https://github.com/gbv/kos-registry) eingetragen ist. Insbesondere folgende JSKOS Concept Scheme Felder sind notwendig:
+## 1. Vokabular identifizieren und beschreiben
+
+Zuerst sollte überprüft werden, ob das neue Vokabular bereits in [BARTOC](https://bartoc.org/) und in der [kos-registry](https://github.com/gbv/kos-registry) eingetragen ist. Zur Beschreibung als [JSKOS Concept Scheme](https://gbv.github.io/jskos/jskos.html#concept-schemes) sind insbesondere folgende Felder notwendig:
 
 * `uri` mit einem globalen, eindeutigen Identifier des Vokabulars (vorzugsweise eine BARTOC-URI)
 * `prefLabel` mit Namen des Vokabulars
