@@ -1,31 +1,26 @@
-Diese Anleitung soll eine kurze, allgemeine Übersicht darüber geben wie neue Vokabulare in das Mapping-Tool Cocoda integriert werden können. Die Details der Umsetzung einzelner Schritte hängen dabei vom jeweiligen Vokabular ab.
+Diese Anleitung soll eine kurze, allgemeine Übersicht darüber geben wie neue Vokabulare in [das Mapping-Tool Cocoda](https://coli-conc.gbv.de/cocoda/) integriert werden können. Die Details der Umsetzung hängen vom jeweiligen Vokabular ab und davon ob das Vokabular in der zentralen Cocoda-Instanz der VZG oder nur in einer eigenen Cocoda-Instanz verfügbar sein soll.
 
 ## Schritt 1: Vokabular identifizieren und beschreiben
 
-Zuerst sollte überprüft werden, ob das neue Vokabular bereits in [BARTOC](https://bartoc.org/) und in der [kos-registry] (https://github.com/gbv/kos-registry) eingetragen ist. Ist dies nicht der Fall, müssen Angaben zum Vokabular zumindest in der Datei `kos.yml` ergänzt werden. Insbesondere folgende JSKOS Concept Scheme Felder sind notwendig:
+Zuerst sollte überprüft werden, ob das neue Vokabular bereits in [BARTOC](https://bartoc.org/) und in der [kos-registry] (https://github.com/gbv/kos-registry) eingetragen ist. Insbesondere folgende JSKOS Concept Scheme Felder sind notwendig:
 
-* uri
-* prefLabel
-* notation
-* namespace oder uriPattern
-* notationPattern
+* `uri` mit einem globalen, eindeutigen Identifier des Vokabulars (vorzugsweise eine BARTOC-URI)
+* `prefLabel` mit Namen des Vokabulars
+* `notation` mit einem Kürzel des Vokabulars
+* `namespace` oder `uriPattern` mit dem URI-Namensraum für die Konzepte des Vokabulars
+* `notationPattern` mit einem regulären Ausdruck zur Überprüfung der Identifier bzw. Notationen der Konzepte des Vokabulars
 
-Bei Verwendung einer eigenen jskos-server Instanz reicht auch die Vokabularbeschreibung lokal zu halten.
+Bei Verwendung einer eigenen jskos-server Instanz reicht auch die Vokabularbeschreibung lokal zu halten, ansonsten müssen die Daten in in der Datei `kos.yml` der kos-registry ergänzt werden. 
 
 ## Schritt 2: Vokabular-Daten analysieren
 
-(…hier ein paar Tools nennen die dabei helfen und Datenformate auflisten...)
-
+*TODO: (…hier ein paar Tools nennen die dabei helfen und Datenformate auflisten...)*
 
 ## Schritt 3: Vokabular-Daten nach JSKOS konvertieren
 
-3.1.1  Wenn das beteiligte Vokabular existiert, weiter mit 3.2
-oder
-3.1.2  Wenn das beteiligte Vokabular nicht existiert muss es von BARTOC oder kos.yaml nach  cocoda.json kopiert werden.
+Konvertierung mit den unten genannten Tools nach JSKOS
 
-3.2 Konvertierung mit den unten genannten Tools nach JSKOS
-
-3.3  Damit die Konvertierung zu einem späteren Zeitpunkt wiederholt werden kann, empfiehlt es  sich die einzelnen Konvertierungsschritte (Herunterladen, Datenbereinigung, Umwandlung  nach KOS…) in einer Makefile einzutragen. 
+Damit die Konvertierung zu einem späteren Zeitpunkt wiederholt werden kann, empfiehlt es  sich die einzelnen Konvertierungsschritte (Herunterladen, Datenbereinigung, Umwandlung  nach KOS…) in einer Makefile einzutragen. 
 
 ## Konvertierung Datenformate
 
