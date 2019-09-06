@@ -88,7 +88,7 @@ Alternativ kann auch eine eigene jskos-server-Instanz und eine eigene Cocoda-Ins
 
 * [jskos-validate]
 * [jskos-convert]
-* [jskos-concept-metrics]
+* [jskos-metrics]
 * [jq]
 * [mc2skos]
 * [skos2jskos]
