@@ -2,13 +2,15 @@ Diese Anleitung soll eine kurze, allgemeine Übersicht darüber geben wie neue V
 
 ## Schritt 1: Vokabular identifizieren und beschreiben
 
-Zuerst sollte überprüft werden, ob das neue Vokabular bereits im Katalog BARTOC (https://bartoc.org/) und in der kos-registry (https://github.com/gbv/kos-registry) eingetragen ist. Ist dies nicht der Fall, müssen Angaben zum Vokabular zumindest in der Datei kos.yml ergänzt werden. Insbesondere folgende JSKOS Concept Scheme Felder sind notwendig:
+Zuerst sollte überprüft werden, ob das neue Vokabular bereits in [BARTOC](https://bartoc.org/) und in der [kos-registry] (https://github.com/gbv/kos-registry) eingetragen ist. Ist dies nicht der Fall, müssen Angaben zum Vokabular zumindest in der Datei `kos.yml` ergänzt werden. Insbesondere folgende JSKOS Concept Scheme Felder sind notwendig:
 
 * uri
 * prefLabel
 * notation
 * namespace oder uriPattern
 * notationPattern
+
+Bei Verwendung einer eigenen jskos-server Instanz reicht auch die Vokabularbeschreibung lokal zu halten.
 
 ## Schritt 2: Vokabular-Daten analysieren
 
