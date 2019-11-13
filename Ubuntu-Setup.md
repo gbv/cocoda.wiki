@@ -1,6 +1,7 @@
 Note: This was written as a step-by-step guide for configuring a fresh VirtualBox VM with Ubuntu 18.04 and installing all the necessary software to run Cocoda and [jskos-server](https://github.com/gbv/jskos-server). If you want to install it on your existing Ubuntu machine, you can skip certain steps.
 
-- Install Ubuntu 18.04 (user: cocoda, pw: mapping)
+- Install Ubuntu 18.04 (user: cocoda, pw: cocoda)
+- switch keyboard layout if needed (e.g. `sudo loadkeys de`)
 - Install software updates and restart
 - Install VirtualBox Guest Additions  and restart
 - (if necessary) Go to Settings -> Devices -> Displays and increase resolution
