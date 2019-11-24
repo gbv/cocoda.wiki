@@ -4,7 +4,7 @@ Diese Anleitung soll eine kurze, allgemeine Übersicht darüber geben wie neue V
 
 * [Arbeitsschritte](#arbeitsschritte)
   1. [Vokabular identifizieren und beschreiben](#1-vokabular-identifizieren-und-beschreiben)
-  2. [Vokabular-Daten analysieren](2-vokabular-daten-analysieren)
+  2. [Vokabular-Daten analysieren](#2-vokabular-daten-analysieren)
   3. [Vokabular-Daten nach JSKOS konvertieren](#3-vokabular-daten-nach-jskos-konvertieren)
   4. [Daten kontrollieren](#4-daten-kontrollieren)
   5. [Daten einspielen](#5-daten-einspielen)
