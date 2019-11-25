@@ -1,5 +1,7 @@
 Diese Anleitung soll eine kurze, allgemeine Übersicht darüber geben wie neue Vokabulare in [das Mapping-Tool Cocoda](https://coli-conc.gbv.de/cocoda/) integriert werden können. Die Details der Umsetzung hängen vom jeweiligen Vokabular ab und davon ob das Vokabular in der [zentralen Cocoda-Instanz der VZG](https://coli-conc.gbv.de/cocoda/app/) oder nur in einer eigenen Cocoda-Instanz verfügbar sein soll.
 
+*Siehe auch <https://github.com/gbv/cocoda-workshop>*
+
 # Übersicht
 
 * [Arbeitsschritte](#arbeitsschritte)
