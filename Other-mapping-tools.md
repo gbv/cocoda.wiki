@@ -12,7 +12,11 @@ Another application to match Wikidata items against individual concepts from aut
 
 Java application for data cleaning with strong support of mapping based on labels and optional properties ([Reconciliation API](https://github.com/OpenRefine/OpenRefine/wiki/Reconciliation-Service-API)).
 
-##  [YAM++](http://yamplusplus.lirmm.fr/)
+## [NAISC-L](https://www.scss.tcd.ie/~mckennl3/naisc/)
+
+Application for interlinking internal Linked Data (LD) entities. Presented at SWIB19. Will be open sourced in 2020 after final usability tests.
+
+## [YAM++](http://yamplusplus.lirmm.fr/)
 
 Bellahsene, Z., Emonet, V., Ngo, D., Todorov, K.: YAM++ Online: a web platform for ontology and thesaurus matching and mapping validation. In: Blomqvist, E., et al. (eds.) ESWC 2017. LNCS, vol. 10577, pp. 137–142. Springer, Cham (2017). <https://doi.org/10.1007/978-3-319-70407-4_26>
 
