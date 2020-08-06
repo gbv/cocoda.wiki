@@ -5,6 +5,8 @@ First, find out which data source the vocabulary (aka *concept scheme*) is embed
 
 ## How to import new vocabularies
 
+*A detailed description in German [is available here](wiki/Integration-neue-Vokabulare-in-Cocoda)*
+
 Vocabularies need to be made available via a HTTP API to be used in Cocoda. There are several ways to do so:
 
 1. Convert the vocabulary into [JSKOS] format and import it into an instance of [jskos-server]. You can run your own instance of jskos-server or ask VZG to import the vocabulary into their public database. 
