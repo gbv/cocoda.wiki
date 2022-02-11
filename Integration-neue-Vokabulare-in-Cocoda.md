@@ -24,3 +24,4 @@ Nach Rücksprache mit der VZG kann das Vokabular in den [zentralen jskos-server]
 
 Alternativ kann auch eine eigene jskos-server-Instanz und eine eigene Cocoda-Instanz aufgesetzt werden.
 
+Technische Details zur Integration siehe <https://github.com/gbv/cocoda-services#usage>.
