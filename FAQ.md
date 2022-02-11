@@ -5,7 +5,7 @@ First, find out which data source the vocabulary (aka *concept scheme*) is embed
 
 ## How to import new vocabularies
 
-*A detailed description in German [is available here](wiki/Integration-neue-Vokabulare-in-Cocoda)*
+*A detailed description in German [is available here](https://github.com/gbv/cocoda/wiki/Integration-neue-Vokabulare-in-Cocoda)*
 
 Vocabularies need to be made available via a HTTP API to be used in Cocoda. There are several ways to do so:
 
