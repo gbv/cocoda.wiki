@@ -1,5 +1,5 @@
 # Cocoda - List of Features
-Last updated: 2023-09-26
+Last updated: 2023-09-26 - work in progress
 
 ## General and Interface
 - Select interface language and vocabulary language(s) (separately)
