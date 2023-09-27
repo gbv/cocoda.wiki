@@ -70,8 +70,7 @@ Last updated: 2023-09-26 - work in progress
 ### Concordances
 - List of existing concordances with source/target vocabulary, description, creator, date, and number of mappings
 - Filter by source/target vocabulary and creator
-- Display total number of mappings
-    - 🙋 Why does it show "Total: 4 of 381,570"
+- Display total number of mappings in concordances
 - Creation of new concordances
     - Requires privilege
     - Source/target scheme, description
