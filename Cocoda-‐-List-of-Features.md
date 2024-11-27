@@ -1,4 +1,4 @@
-Last updated: 2023-09-26 - work in progress
+Last updated: 2024-11-27 - work in progress
 
 ## General and Interface
 - Select interface language and vocabulary language(s) (separately)
@@ -10,7 +10,7 @@ Last updated: 2023-09-26 - work in progress
     - Deleted mappings can be restored
 - Favorite concepts
     - Star icon in the top right
-    - Concepts can be favorited for quick access
+    - Concepts can be favorited for quick access (via star or drag-and-drop)
 
 ## Login
 - To be able to create or assess mappings, a user account is needed
@@ -19,9 +19,9 @@ Last updated: 2023-09-26 - work in progress
 - Identity used for saving mappings can be chosen (custom name, select provider URI or generic URI)
 
 ## Vocabulary Selection
-- Choose source/target vocabulary that are used for mapping
+- Choose source/target vocabularies that are used for mapping
 - Search list of available vocabularies
-- Filter by language and type
+- Filter by source, language, and type
 
 ## Scheme Details
 - Show details for selected vocabulary
@@ -77,9 +77,9 @@ Last updated: 2023-09-26 - work in progress
 
 ### Search
 - List mappings from different mapping registries (sources for existing mappings)
-    - Default is: all mappings, sorted descending by creation date (note that some registries do not support listing all mappings)
+    - Default is: all mappings, sorted descending by creation date (note that some registries do not support sorting by date or listing all mappings)
 - Main filters: source vocabulary, source concept (notation/URI), target vocabulary, target concept (notation/URI)
-- Additional filters: creator (name/URI), mapping relation, cardinality (1-to-1, 1-to-n), assessment, concordance, bidirectional search
+- Additional filters (hidden by default): creator (name/URI), mapping relation, cardinality (1-to-1, 1-to-n), assessment, concordance, bidirectional search
 - Hide unneeded registries
 - Swap directions
 - Change target mapping registry (for saving mappings via Mapping Editor)
