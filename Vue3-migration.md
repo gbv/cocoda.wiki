@@ -1,5 +1,7 @@
 This page tracks <https://github.com/gbv/cocoda/issues/583> with additional notes and discussion
 
+The [vue3 branch](https://github.com/gbv/cocoda/tree/vue3) is automatically deployed at <https://coli-conc.gbv.de/cocoda/vue3/>.
+
 ## [Remove APIs](https://v3-migration.vuejs.org/breaking-changes/#removed-apis)
 
 *Please check if Cocoda feature has been removed from Cocoda code or it never used the feature anyway*
